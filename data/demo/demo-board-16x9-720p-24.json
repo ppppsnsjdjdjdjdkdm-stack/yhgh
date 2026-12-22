@@ -1,0 +1,285 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "endHold": 0.4,
+  "marker": true,
+  "camera": [
+    [
+      0,
+      640,
+      360,
+      1
+    ]
+  ],
+  "events": [
+    {
+      "type": "fill",
+      "from": 3.85,
+      "to": 4.45,
+      "color": "wash",
+      "points": [
+        [
+          1100,
+          180
+        ],
+        [
+          534,
+          180
+        ],
+        [
+          1100,
+          486
+        ]
+      ]
+    },
+    {
+      "type": "fill",
+      "from": 4.45,
+      "to": 5.05,
+      "color": "warm",
+      "points": [
+        [
+          1100,
+          486
+        ],
+        [
+          534,
+          180
+        ],
+        [
+          534,
+          486
+        ]
+      ]
+    },
+    {
+      "type": "fill",
+      "from": 7.2,
+      "to": 7.55,
+      "color": "warm",
+      "points": [
+        [
+          90,
+          241
+        ],
+        [
+          361,
+          241
+        ],
+        [
+          361,
+          486
+        ],
+        [
+          90,
+          486
+        ]
+      ]
+    },
+    {
+      "type": "label",
+      "from": 0.15,
+      "to": 0.85,
+      "at": [
+        1216,
+        43
+      ],
+      "height": 56,
+      "align": "right",
+      "direction": "rtl",
+      "color": "ink",
+      "text": "إيجاد نصف المساحة"
+    },
+    {
+      "type": "stroke",
+      "from": 0.85,
+      "to": 1.15,
+      "color": "blue",
+      "width": 5,
+      "paths": [
+        [
+          [
+            1216,
+            115
+          ],
+          [
+            890,
+            117
+          ],
+          [
+            672,
+            113.66666666666667
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "stroke",
+      "from": 1.2,
+      "to": 2.35,
+      "color": "ink",
+      "width": 6,
+      "paths": [
+        [
+          [
+            1100,
+            180
+          ],
+          [
+            534,
+            180
+          ],
+          [
+            534,
+            486
+          ],
+          [
+            1100,
+            486
+          ],
+          [
+            1100,
+            180
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "stroke",
+      "from": 2.95,
+      "to": 3.8,
+      "color": "accent",
+      "width": 6,
+      "paths": [
+        [
+          [
+            1100,
+            486
+          ],
+          [
+            534,
+            180
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "label",
+      "from": 4.2,
+      "to": 4.55,
+      "at": [
+        936,
+        262
+      ],
+      "height": 55,
+      "align": "center",
+      "direction": "rtl",
+      "color": "blue",
+      "text": "أ"
+    },
+    {
+      "type": "label",
+      "from": 4.88,
+      "to": 5.2,
+      "at": [
+        698,
+        351
+      ],
+      "height": 55,
+      "align": "center",
+      "direction": "rtl",
+      "color": "accent",
+      "text": "ب"
+    },
+    {
+      "type": "label",
+      "from": 5.25,
+      "to": 5.95,
+      "at": [
+        817,
+        507
+      ],
+      "height": 36,
+      "align": "center",
+      "direction": "rtl",
+      "color": "ink",
+      "text": "مثلثان متساويان"
+    },
+    {
+      "type": "stroke",
+      "from": 6.6,
+      "to": 7.15,
+      "color": "blue",
+      "width": 5,
+      "paths": [
+        [
+          [
+            522,
+            363
+          ],
+          [
+            399,
+            363
+          ]
+        ],
+        [
+          [
+            412,
+            350
+          ],
+          [
+            399,
+            363
+          ],
+          [
+            412,
+            376
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "label",
+      "from": 7.45,
+      "to": 8.2,
+      "at": [
+        225,
+        289
+      ],
+      "height": 93,
+      "align": "center",
+      "direction": "ltr",
+      "color": "accent",
+      "text": "1/2"
+    },
+    {
+      "type": "label",
+      "from": 8.25,
+      "to": 8.8,
+      "at": [
+        225,
+        393
+      ],
+      "height": 39,
+      "align": "center",
+      "direction": "rtl",
+      "color": "ink",
+      "text": "المساحة"
+    },
+    {
+      "type": "label",
+      "from": 8.85,
+      "to": 9.45,
+      "at": [
+        640,
+        622
+      ],
+      "height": 33,
+      "align": "center",
+      "direction": "rtl",
+      "color": "blue",
+      "text": "مساحة كل مثلث تساوي نصف المستطيل"
+    }
+  ]
+}

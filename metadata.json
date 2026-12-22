@@ -1,0 +1,6 @@
+{
+  "name": "سبورة",
+  "description": "أداة محلية على Windows لصناعة فيديوهات الشرح العربية بتقنية السبورة البيضاء باستخدام render.py وFFmpeg.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

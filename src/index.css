@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "TajawalLocal";
+  src: url("/fonts/Tajawal-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root,
+html[data-theme="night"] {
+  --bg: #0e1218;
+  --header: #121720;
+  --surface: #181f2a;
+  --surface-2: #1f2735;
+  --surface-hover: #273142;
+  --border: #263042;
+  --text: #eef2f7;
+  --text-muted: #98a4b8;
+  --accent: #7ca3ff;
+  --accent-hover: #92b3ff;
+  --accent-fg: #0c1424;
+  --ok: #4ade80;
+  --warn: #f2b75c;
+  --warn-bg: rgba(242, 183, 92, 0.1);
+  --warn-border: rgba(242, 183, 92, 0.28);
+  --danger: #f87171;
+  --danger-bg: rgba(248, 113, 113, 0.12);
+  --danger-border: rgba(248, 113, 113, 0.3);
+  --thumb-bg: #131923;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="forest"] {
+  --bg: #0d1511;
+  --header: #111c16;
+  --surface: #16241d;
+  --surface-2: #1d2f26;
+  --surface-hover: #253b30;
+  --border: #253a2f;
+  --text: #ebf2ee;
+  --text-muted: #93aa9d;
+  --accent: #6ac497;
+  --accent-hover: #82d1a9;
+  --accent-fg: #091a12;
+  --ok: #6ee7b7;
+  --warn: #e8be66;
+  --warn-bg: rgba(232, 190, 102, 0.1);
+  --warn-border: rgba(232, 190, 102, 0.28);
+  --danger: #f87171;
+  --danger-bg: rgba(248, 113, 113, 0.12);
+  --danger-border: rgba(248, 113, 113, 0.3);
+  --thumb-bg: #111d17;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="day"] {
+  --bg: #faf7f2;
+  --header: #faf7f2;
+  --surface: #ffffff;
+  --surface-2: #f1eae0;
+  --surface-hover: #e7dfd1;
+  --border: #e1d7c8;
+  --text: #293848;
+  --text-muted: #5f6c78;
+  --accent: #1b6c96;
+  --accent-hover: #15597d;
+  --accent-fg: #ffffff;
+  --ok: #15803d;
+  --warn: #b45309;
+  --warn-bg: rgba(246, 230, 213, 0.65);
+  --warn-border: rgba(185, 78, 34, 0.28);
+  --danger: #b94e22;
+  --danger-bg: rgba(246, 230, 213, 0.72);
+  --danger-border: rgba(185, 78, 34, 0.35);
+  --thumb-bg: #f4f1ea;
+  --shadow: 0 10px 28px rgba(41, 56, 72, 0.08);
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "TajawalLocal", "Segoe UI", "Tahoma", system-ui, sans-serif;
+  direction: rtl;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.font-mono-num {
+  font-family: ui-monospace, "Cascadia Mono", "Consolas", "Courier New", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
